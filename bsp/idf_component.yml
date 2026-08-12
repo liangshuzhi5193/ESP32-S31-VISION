@@ -1,0 +1,18 @@
+version: "0.1.0"
+description: Board Support Package for ESP32-S31-VISION
+
+targets:
+  - esp32s31
+
+dependencies:
+  idf: ">=5.5"
+
+  espressif/esp_lcd_co5300:
+    version: "^2.1.0"
+    public: true
+
+  espressif/esp_video:
+    git: https://github.com/espressif/esp-video-components.git
+    path: esp_video
+    version: 4ef3d1e76924271ff63c5fc3812545bfffbc4a37
+    public: true
